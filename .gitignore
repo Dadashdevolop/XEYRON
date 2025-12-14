@@ -1,0 +1,55 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.melior_cache/
+.buildlog/
+build/
+**/build/
+**/.gradle/
+**/local.properties
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+web/.dart_tool/
+
+# Flutter generated assets
+build/
+.flutter-plugins-dependencies
+.flutter-plugins
+
+# IntelliJ/VS Code
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Python/Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.env
+.env*/
+venv/
+*.log
+*.sqlite3
+_db_backup*/
+db.sqlite3
+
+# Model/data artifacts
+*.cbm
+*.pkl
+catboost_info/
+*.tfevents
+*.tsv
+
+# System files
+.DS_Store
+Thumbs.db
